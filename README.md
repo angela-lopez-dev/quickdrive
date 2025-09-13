@@ -11,5 +11,6 @@ Quickdrive is a ready for use file upload, storage and download service availabl
 * File upload / download mechanism
 * Antivirus scan
 * Authentication
+* File-level authorities
 * DockerFile
 * Documentation & configuration
