@@ -1,0 +1,5 @@
+database:
+  type: "postgres"
+  url: jdbc:postgresql://localhost:5435/test
+  username: test
+  password: test
