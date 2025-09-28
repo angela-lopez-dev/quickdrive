@@ -30,7 +30,7 @@ public class UserConfigEnvironmentPostProcessor implements EnvironmentPostProces
         outputProperties.put("spring.jpa.properties.hibernate.dialect", "");
 
         String driverClassName = switch (databaseConfig.getType()){
-            case "postgres" -> "org.postgresql.Driver";
+            case "postgresql" -> "org.postgresql.Driver";
             default -> {
                 throw new IllegalStateException("Unable to consume external database configuration : database type not supported: " + databaseConfig.getType());
             }

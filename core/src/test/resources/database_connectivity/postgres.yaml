@@ -1,5 +1,5 @@
 database:
-  type: "postgres"
+  type: "postgresql"
   url: jdbc:postgresql://localhost:5435/test
   username: test
   password: test
