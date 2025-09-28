@@ -89,6 +89,7 @@ Any user belonging to a group listed in `file_access` for a given file has acces
 
 ### Filesystem Layout
 
+#### Filesystem <-> database mapping
 When a user uploads a file:
 
 1. The file is stored on the filesystem.
@@ -125,3 +126,6 @@ The root storage directory is organized as follows:
       collectively owns the `engineering/` directory.
     - Access :  `jane_doe` and any other member of the `engineering` group.
 
+#### File access and authorities
+
+As a temporary mechanism, only owners are allowed to delete or rename a file. All members of groups authorized to access a file may download it.
